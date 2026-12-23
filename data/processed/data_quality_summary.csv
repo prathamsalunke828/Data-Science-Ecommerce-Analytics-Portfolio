@@ -1,0 +1,2 @@
+raw_rows,deduplicated_rows,exact_duplicate_rows,invalid_date_rows,missing_customer_id_rows,missing_description_rows,cancellation_rows,return_rows,sale_rows
+1067371,1055238,12133,0,242870,4382,19433,22889,1032343

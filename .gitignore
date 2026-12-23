@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.DS_Store
+data/processed/*.pkl
+# Keep the raw workbook in the downloadable ZIP, but do not commit it to GitHub by default.
+data/raw/online_retail_II.xlsx
+*.db
